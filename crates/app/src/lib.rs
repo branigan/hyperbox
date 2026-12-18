@@ -23,6 +23,7 @@ pub mod diagnostics;
 mod file_url;
 pub mod fold_rule;
 pub mod html;
+pub mod i18n;
 pub mod install;
 pub mod instance;
 mod invitation_card;

@@ -86,6 +86,8 @@ fn main() {
     if let Some(app) = app.as_mut() {
         hyperbox::set_identity(app);
     }
+    // English, unless `HYPERBOX_LANG` asks for a language: the checks compare English words.
+    hyperbox::i18n::install(hyperbox::i18n::Choice::Explicit);
     let mut engine = QQmlApplicationEngine::new();
     if let Some(mut engine) = engine.as_mut() {
         if hyperbox::qml_dev::from_source() {
